@@ -1,5 +1,7 @@
 DSF Spring 2024 Learner Log Entry #1
 
+![]()
+
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
 
