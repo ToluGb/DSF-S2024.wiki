@@ -20,7 +20,7 @@ Here is how the **rose/bud/thorn** learning model works:
 ### Rose:
 
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
-* I found the HackMD tool used for FOSS lesson 1 very interesting; I would consider using it for future work to present to people.
+* I found the HackMD tool used for FOSS lesson 1 very interesting; I would consider using it for future work to present my work publicly.
 * I enjoyed the breakout sessions; They were very interactive and insightful.
 
 ### Bud:
