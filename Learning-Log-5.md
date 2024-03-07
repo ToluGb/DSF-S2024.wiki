@@ -2,7 +2,7 @@
 
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
-* We learned about version control, particularly how the Git version control. We had a hands-on session which was very helpful to learn how to use Git to interact with remote repositories on GitHub. I re-learned how to link my remote repository to my local machine through Git. I enjoyed the hands-on session.
+* I learned about version control, particularly how the Git version control. I had a hands-on session which was very helpful to learn how to use Git to interact with remote repositories on GitHub. I re-learned how to link my remote repository to my local machine through Git. I enjoyed the hands-on session.
 
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
