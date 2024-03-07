@@ -2,7 +2,7 @@
 
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
-* We talked about reproducibility and the importance of doing more of our work on the cloud. We also had a hands-on session trying out Shell on Cyverse. One thing I'm looking forward to is the time when I will need to use Cyverse resources to do my work
+* I learned about reproducibility and the importance of doing more of our work on the cloud. We also had a hands-on session trying out Shell on Cyverse. One thing I'm looking forward to is the time when I will need to use Cyverse resources to do my work
 
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
